@@ -20,7 +20,7 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 
 **Lottie Moon Christmas Offering for International Mission**   
 
-
+[Give to the Lottie Moon Christmas Offering](https://www.imb.org/lottie-moon/)
 <img width="391" height="782" alt="image" src="https://github.com/user-attachments/assets/481e57ff-854e-4767-a791-0491f46bb9bf" />  
 
 
