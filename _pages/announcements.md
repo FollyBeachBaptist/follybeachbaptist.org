@@ -9,6 +9,19 @@ header:
 
 <hr>     
 
+ <hr>  
+ 
+
+ **Birthday Party For Jesus!!**  
+ <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/116928ed-84ee-465b-8b0b-a6de76c35182" />  
+
+ <hr>    
+
+ **Living Nativity**  
+ 
+
+
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/a3fad19d-34d6-4a61-ab8d-f56036fd3ed0" />
 
 
 <hr>  
@@ -124,29 +137,7 @@ We also have Bible studies for all ages (preschool, children, youth, and adults)
    
 
 
- **Annual Folly Beach Community Christmas Tree Lighting**  
-<img width="960" height="720" alt="Slide9" src="https://github.com/user-attachments/assets/981e1254-d51a-4bd9-aaa4-1a75f64ef7bd" />
 
- <hr>  
- 
-
- **Birthday Party For Jesus!!**  
- <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/116928ed-84ee-465b-8b0b-a6de76c35182" />  
-
- <hr>    
-
- **Living Nativity**  
- 
-
-
-<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/a3fad19d-34d6-4a61-ab8d-f56036fd3ed0" />
-
-
-  <hr>
-
-
-
-     
 
 
  
