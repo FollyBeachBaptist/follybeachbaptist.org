@@ -7,7 +7,7 @@ header:
 author: default
 ---
 **Pray at the Pier**  
-<img width="1560" height="1008" alt="image" src="https://github.com/user-attachments/assets/67a75c8b-dcf2-41e3-adc4-750137524f6a" />
+<img width="960" height="720" alt="Pier Standard img" src="https://github.com/user-attachments/assets/a50b25bf-eb3d-43f9-8290-50ebe65b5b6b" />
 
   <hr>   
   
