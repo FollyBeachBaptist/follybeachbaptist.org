@@ -28,7 +28,7 @@ header:
 **Audio Visual Team**   
 Sharon Setzer *Team Leader*  
 Terri Smith  
-Matt beasley
+
 
 **Pianist**  
 Linda Frier
