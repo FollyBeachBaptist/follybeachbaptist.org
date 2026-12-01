@@ -1,0 +1,63 @@
+---
+permalink: /outreach/pray-charleston-december-2026/
+title: "Pray Charleston – December 2026 Prayer Guide"
+author: default
+---
+
+<p><a href="/outreach/">Back to Outreach</a></p>
+<p><img src="data:image/webp;base64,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" width="326" height="186" alt="Pray Charleston logo"></p>
+<p>Introduction: This prayer guide is created for participants to use for 30 or 60 minutes of prayer time for the Charleston and surrounding areas, as signed up under Pray Charleston, one of the pathways of Charleston United. May we unite as one as we lift our requests to the Lord for our Greater Charleston Area. If you would like additional resources for community prayer, please visit our website at <a href="https://www.praycharleston.com/">Pray Charleston website</a>.</p>
+<p>Attribute/Action of God Focus: God is our Yoke Bearer</p>
+<p>Area Focus: The people of Charleston especially the unsaved</p>
+<blockquote><p>Take my yoke upon you and learn from Me, for I am gentle and lowly in heart, and you will find rest for your souls. For my yoke is easy and My burden is light. Matt 11:29-30 NKJV</p></blockquote>
+<blockquote><p>I AM the LORD your God, who brought you out of the land of Egypt, that you should not be their slaves; I have broken the bands of your yoke and made you walk upright. Leviticus 26:13 NKJV</p></blockquote>
+<blockquote><p>Stand fast therefore in the liberty by which Christ has made us free, and do not be entangled again with a yoke of bondage. Galatians 5:1 NKJV</p></blockquote>
+<h2>Prayer Schedule Suggestions</h2>
+<p>Praise God for who He is - Repent on behalf of our city and ourselves - Appreciate in thanksgiving what God has done and is doing – Ask on behalf of our city - Yield to the Word and His Spirit showing each of us how to pray</p>
+<h2>Praying for the unsaved and struggling believer -</h2>
+<blockquote><p>Now this is eternal life: that they know you, the only true God, and Jesus Christ, whom you have sent.” John 17:3.</p></blockquote>
+<p>Please pray:</p>
+<ul>
+<li>that the Father will draw people to Jesus, making him unignorable and opening their heart to His love. John 6:44</li>
+<li>that people will freely accept Jesus, learn from him in his gentleness and find rest for their souls. Matt 11:29</li>
+<li>that Jesus will meet people in their questions, in their yokes, bring healing where they’ve been hurt, and help them understand the truth of the gospel.</li>
+<li>that Jesus will bring people into their life who will listen well, love them faithfully, be models of light and share the hope of Jesus with gentleness and love. 1 Peter 3:15</li>
+<li>that the church will be a beacon of light – distinct, welcoming and clear witnesses to His word. Romans 13:2, Acts 2:42</li>
+</ul>
+<p>Please pray to reach your own family members, neighbors and others – additionally pray for your own obedience to speak about your faith in Jesus to others.</p>
+<ul>
+<li>I pray that [name] comes to trust in Jesus, receives His forgiveness, and discovers the joy of walking with Him.</li>
+<li>I ask God for wisdom to know when to speak and when to listen. That I will be confident in my testimony, trusting His Holy Spirit with my loving words. Colossians 4:2–6</li>
+</ul>
+<blockquote><p>“The Lord is not slow in keeping his promise, as some understand slowness. Instead, he is patient with you, not wanting anyone to perish, but everyone to come to repentance.” 2 Peter 3:9</p></blockquote>
+<h2>Charleston United and Pray Charleston</h2>
+<p>Please pray for our prayer movement (we’ve had 4 new churches and ministries join us in November):</p>
+<p>Mission - To make Jesus unignorable to every man, woman, and child in the Greater Charleston area. Please pray that we:</p>
+<ul>
+<li>Continue advancing the number of churches/prayer groups/teams to join the 24/7 prayer movement so that we are praying continually for the needs (yokes) of the people.</li>
+<li>That we will continue to be wise, &amp; diligent in hearing the prayers of the city being faithful to God’s calling.</li>
+<li>Identify &amp; pray for the Lord to unify us as we see His victory and His glory in significant areas of darkness &amp; brokenness in the tri-county area</li>
+<li>Pray as we contact leaders in our region for prayer requests and needs as we seek to learn from them, pray for those specific requests and then report out how the Lord is answering our prayers.</li>
+</ul>
+<h2>State of South Carolina</h2>
+<ul>
+<li>May we the people of the State of South Carolina pray continually and see the blessings of His hand as we agree across denominations and cities for His purposes, working together, in unity, as one Body</li>
+<li>Pray that we will be humble and a united people displaying His solutions to others for His glory.</li>
+</ul>
+<h2>Our Nation</h2>
+<ul>
+<li>That our leaders will humble themselves and receive Jesus as their Savior finding peace and rest for their souls in His Word, and are led by the Spirit</li>
+<li>That they will be protected from the schemes of the enemy who seeks to kill, steal and destroy our nation</li>
+<li>For families to be united by the Lord thy God. May God remove the wall of hostility that divides so His family can multiply in our nation and be unity under his rest.</li>
+</ul>
+<p>Thank you for your participation this year. During this Christmas season, may we remember the words that he prayed for us: “I pray also for those who will believe in me (Jesus) through their (us) message, that all of them may be one, Father, just as you are in me and I am in you. May they also be in us so that the world may believe that you sent me” John 17:20-21. “So that they may be brought to complete unity” John 17:23b !!</p>
+<h2>Closing Praise</h2>
+<p>Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen. 1 Tim 1:17 NKJV</p>
+<p>This guide is provided for the use of the people of the Greater Charleston area to unite and pray. If anyone has questions about the Pray Charleston movement – please email me at <a href="mailto:brad@chsunited.org">brad@chsunited.org</a> or visit our website – <a href="https://www.praycharleston.com/">Pray Charleston</a>. You can sign up, if called, to pray once per month at a specific time. The monthly attributes are provided by The Grand Invitation, whose mission is to unite everyone under His Attributes and Actions.</p>
+<blockquote><p>“If my people, who are called by my name, will humble themselves and pray and seek my face and turn from their wicked ways, then I will hear from heaven, and I will forgive their sins and will heal their land.” 2 Chronicles 7:14.</p></blockquote>
+<h2>Follow Pray Charleston</h2>
+<ul>
+<li><a href="https://www.instagram.com/praycharleston/">Pray Charleston on Instagram</a></li>
+<li><a href="https://www.facebook.com/profile.php?id=61574439527273">Pray Charleston on Facebook</a></li>
+<li><a href="https://www.linkedin.com/search/results/all/?keywords=Pray%20Charleston&amp;origin=RICH_QUERY_TYPEAHEAD_HISTORY&amp;heroEntityKey=urn%3Ali%3Aorganization%3A146901924&amp;position=0">Pray Charleston on LinkedIn</a></li>
+</ul>
