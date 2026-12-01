@@ -9,33 +9,29 @@ header:
 
 <hr>     
 
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/05d13ded-388d-4c80-ab18-3e07a7d637ea" />  
+
 
 <hr>  
 
 
 
-**Sunday, November 29th is the First Day of Advent Season**
+**Join us in Worship this Advent Season**  
+
 We have a limited supply of FREE Advent and Christmas Devotionals
-which accompany the Advent Sermon Series "God With Us".
-Come on the 29th to get yours!!**
+which accompany the Advent Sermon Series "God With Us".**
     
- <img width="960" height="720" alt="Slide3" src="https://github.com/user-attachments/assets/39a96e96-4252-4a94-99b8-a057ac9754eb" />  
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/45359e49-8ded-4e9b-9c56-b40dc6ee1f51" />
 
 <hr>
 
 
 
-**Thanksgiving Week Office Hours**  
-<img width="960" height="720" alt="Slide8" src="https://github.com/user-attachments/assets/ea466b8a-ba01-49ca-8485-194a71c819c2" />
 
-
-<hr>     
 
 
 
  **Pray at the Pier**  
-<img width="960" height="720" alt="Slide17" src="https://github.com/user-attachments/assets/5d75bca0-a023-4c1f-9a02-17a1fa2840d0" />
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/455b439c-898a-463c-880e-fea8395b9f4a" />
 
   <hr>  
   
@@ -51,8 +47,8 @@ Come on the 29th to get yours!!**
 
 
   **Soup and Soul Ministry**  
-<img width="1448" height="1086" alt="SOUP MONDAYS" src="https://github.com/user-attachments/assets/90e0dc76-58df-4a4b-b59e-351d31346f41" />
 
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/403c6ae4-7bee-4523-aa1c-6b9f79b5f23c" />
 
 
  <hr>   
@@ -82,8 +78,8 @@ Come on the 29th to get yours!!**
  <hr>  
 
  **WMU**  
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/9dd9cd5c-410a-4407-ac7c-accbde4dbf6a" />
 
-<img width="1448" height="1086" alt="WMU GRAPHIC" src="https://github.com/user-attachments/assets/13bd32f0-ae55-409c-9e2d-a5caf60528cd" />
 
 
 
