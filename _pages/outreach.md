@@ -6,6 +6,14 @@ header:
   og_image: /assets/images/preview.jpg
 author: default
 ---
+## Pray Charleston
+
+Join us in praying for Greater Charleston. The December guide focuses on God as our Yoke Bearer and offers prayer prompts for a 30- or 60-minute prayer time.
+
+[Read the December 2026 Pray Charleston Prayer Guide](/outreach/pray-charleston-december-2026/)
+
+---
+
 **Pray at the Pier**  
 <img width="960" height="720" alt="Pier Standard img" src="https://github.com/user-attachments/assets/a50b25bf-eb3d-43f9-8290-50ebe65b5b6b" />
 
