@@ -30,12 +30,7 @@ Operation Christmas Child demonstrates God's love in a tangible way. Shoe boxes 
 
 The boxes contain Toys, School supplies, and Hygiene items. Gifts for the boxes are collected March through October, and packed into the boxes at our annual **Christmas At The Beach** OCC Packing party.  
 
-<img width="960" height="720" alt="image" src="https://github.com/user-attachments/assets/1f637cc0-7b6c-4de2-a6cb-176824fa7ce6" />
-
   
-For additional information in contributing or volunteering,  please **contact Charlotte Culpepper at 843-908-5858 or Mary Hadley Knapp at 207-319-5597**  
-Or Check here (https://www.samaritanspurse.org/operation-christmas-child/what-goes-in-my-shoebox-suggestions/)
-for suggested gifts and prohibited items.  
 <hr>  
 
 
@@ -92,13 +87,14 @@ along with a gospel tract.
 <hr>
 
 **WMU**   
-<img width="698" height="275" alt="image" src="https://github.com/user-attachments/assets/92bef2ca-2314-42c9-963e-d5b25b7184f6" />
+
+<img width="1448" height="1086" alt="WMU Standard img" src="https://github.com/user-attachments/assets/84858681-329e-4a52-a965-93bc786ecd4a" />
 
 South Carolina WMU's vision statement is "empowering churches and believers to participate in
 fulfilling the Great Commission." FBBC WMU provides various ministry activities throughout the year.  
 They are a multiple year holder of the Triple A award obtained by meeting a minimum of 37 objectives
 within the year.
-<img width="195" height="258" alt="image" src="https://github.com/user-attachments/assets/fe71daa1-67cf-4dd9-804d-591897813da6" />  
+
 <hr>
 **Pantry Closet**    
 <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/72090f07-0326-4dda-b16f-295e14111fa6" />
