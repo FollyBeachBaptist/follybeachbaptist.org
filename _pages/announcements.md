@@ -145,7 +145,7 @@ We also have Bible studies for all ages (preschool, children, youth, and adults)
 
  **Recovery in Christ**  
 
-<img width="960" height="720" alt="Slide10" src="https://github.com/user-attachments/assets/241d68bc-a9ee-48ce-a552-91384fb90b1c" />
+<img width="960" height="720" alt="RIC Standard img" src="https://github.com/user-attachments/assets/eb953ede-9c3d-45ec-9df4-0f71ef1e8b5f" />
 
 
 
