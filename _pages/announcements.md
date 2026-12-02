@@ -18,12 +18,13 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 
 <hr>  
 
-**Lottie Moon Christmas Offering for International Mission**   
-
-<a href="https://secure.myvanco.com/L-Z0TS/campaign/C-11QFN" aria-label="Donate to the Lottie Moon Christmas Offering" style="display:inline-block; min-width:10.7em; padding:0.5em 1em; border-radius:6px; background-color:#5224f2; color:#fff; text-align:center; text-decoration:none;">Donate</a>
+**Lottie Moon Christmas Offering for International Missions**   
 
 
-[Learn How the Lottie Moon Christmas Offering Supports International Missions](https://www.imb.org/faq/what-is-the-lottie-moon-christmas-offering/)  
+
+[Learn How the Lottie Moon Christmas Offering Supports International Missions](https://www.imb.org/faq/what-is-the-lottie-moon-christmas-offering/)    
+
+<a href="https://secure.myvanco.com/L-Z0TS/campaign/C-11QFN" aria-label="Donate to the Lottie Moon Christmas Offering" style="display:inline-block; min-width:10.7em; padding:0.5em 1em; border-radius:6px; background-color:#5224f2; color:#fff; text-align:center; text-decoration:none;">Donate</a> 
 
  
 <img width="391" height="782" alt="image" src="https://github.com/user-attachments/assets/481e57ff-854e-4767-a791-0491f46bb9bf" />   
