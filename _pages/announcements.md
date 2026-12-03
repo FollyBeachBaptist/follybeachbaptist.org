@@ -62,7 +62,7 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 **Join us in Worship this Advent Season**  
 
 We have a limited supply of FREE Advent and Christmas Devotionals
-which accompany the Advent Sermon Series "God With Us".**
+which accompany the Advent Sermon Series "God With Us".
     
 <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/45359e49-8ded-4e9b-9c56-b40dc6ee1f51" />
 
