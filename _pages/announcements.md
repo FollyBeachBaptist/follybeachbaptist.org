@@ -68,9 +68,11 @@ which accompany the Advent Sermon Series "God With Us".**
 
 <hr>
 
+**We Will Have a Christmas Eve Service**  
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/293ab0ff-a20e-46ba-9da7-d953c7ea791d" />
 
 
-
+<hr>
 
 
 
