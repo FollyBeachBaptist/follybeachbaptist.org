@@ -24,7 +24,15 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 <img width="960" height="720" alt="Slide15" src="https://github.com/user-attachments/assets/262b9cca-7fa4-4b7c-baee-7c1a867f6c92" />
 
 
-  <hr>  
+  <hr>    
+
+**Living Nativity**  
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/c526c60b-47bb-432e-9d3f-c4bfe421fce2" />  
+
+<hr>  
+
+
+
 
 **Young Life Student Ministry**  
 <img width="1500" height="1125" alt="image" src="https://github.com/user-attachments/assets/42a2dc14-38ef-4709-9521-d5498b479fad" />
