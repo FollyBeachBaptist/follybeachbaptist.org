@@ -1,6 +1,6 @@
 # Navigation Bar (add, edit, or remove links)
 main:
-  - title: "Guest Book"
+  - title: "Sign in To Our Guest Book"
     url: "https://docs.google.com/forms/d/e/1FAIpQLSdkO2Yy_VaO4MDe4yl2sJAPR12WcqFtSIvgOZ3hqwUtDO_c7g/viewform?usp=pp_url&entry.1637954295=Webpage+Visitor"
   - title: "Happenings/Events"
     url: /announcements/
