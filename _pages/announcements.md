@@ -50,7 +50,7 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 
  **Living Nativity**  
  
-<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/cae49d94-7409-4227-968c-4594cec7b562" />
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/839236cf-d025-494a-a6a6-c97c8e24e1bd" />
 
 
 
