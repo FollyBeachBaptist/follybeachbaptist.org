@@ -163,6 +163,11 @@ We also have Bible studies for all ages (preschool, children, youth, and adults)
 
    <hr>   
    
+**Holiday Office Hours**  
+<img width="1500" height="1125" alt="image" src="https://github.com/user-attachments/assets/add681ba-c571-4493-8429-e8a17f8eec1d" />   
+
+ <hr>  
+ 
 
 
 
