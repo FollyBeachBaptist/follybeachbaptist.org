@@ -43,8 +43,7 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
  <hr>  
  
 
- **Birthday Party For Jesus!!**  
- <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/116928ed-84ee-465b-8b0b-a6de76c35182" />  
+
 
  <hr>    
 
