@@ -47,8 +47,9 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 
  <hr>    
 
- **Our Living Nativity Dates have been Changed due to expected rain!!!**  
- <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/45c96c2a-ec4f-4cb6-a4ca-ea39c16eebbd" />
+ **Living Nativity**  
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/76b29f94-382c-48b8-9d3e-87b03c04db99" />
+
 
 
 
