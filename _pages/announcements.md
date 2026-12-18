@@ -8,8 +8,8 @@ header:
 
 <hr>  
 
-**ANNUAL BUDGET REVIEW**  
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/7c556932-0b51-4069-9fdc-8e5e1d0749ed" />
+**ANNUAL BUDGET VOTE**  
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/303e0c6c-c53c-4e54-a02c-5dfc1dbcf21f" />
 
  <hr>  
 
