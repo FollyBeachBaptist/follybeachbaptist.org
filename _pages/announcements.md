@@ -83,7 +83,7 @@ which accompany the Advent Sermon Series "God With Us".
   <hr>  
 
   **Women's Bible Study**  
-  <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/dc0b6a92-48e5-4d29-a8d6-7f3cd52eade3" />  
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/1fb89b91-198a-4faa-a2ca-2ae1f4ab286b" />
 
   <hr>  
   
