@@ -80,7 +80,13 @@ which accompany the Advent Sermon Series "God With Us".
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/455b439c-898a-463c-880e-fea8395b9f4a" />
 
   <hr>  
+
+  **Women's Bible Study**  
+  <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/dc0b6a92-48e5-4d29-a8d6-7f3cd52eade3" />  
+
+  <hr>  
   
+
   **Men's Bible Study  
   Mondays at 6:45pm**       
   Join a brotherhood of faith as we dive into Scripture, share life's challenges, and grow together in Christ. Whether you're new to the Bible or a seasoned believer, this group offers a welcoming space for honest conversation, spiritual encouragement, and practical application. Come as you are----Leave strengthened.
