@@ -78,7 +78,7 @@ which accompany the Advent Sermon Series "God With Us".
 
 
  **Pray at the Pier**  
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/455b439c-898a-463c-880e-fea8395b9f4a" />
+<img width="960" height="720" alt="Pier Standard img" src="https://github.com/user-attachments/assets/cc23d3a0-b452-4a8d-8351-7b4bce6307a3" />
 
   <hr>  
 
@@ -131,7 +131,7 @@ which accompany the Advent Sermon Series "God With Us".
  <hr>  
 
  **WMU**  
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/9dd9cd5c-410a-4407-ac7c-accbde4dbf6a" />
+<img width="1448" height="1086" alt="WMU Standard img" src="https://github.com/user-attachments/assets/06b1e795-69f0-408e-9a61-a9dfb2499349" />
 
 
 
