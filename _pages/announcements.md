@@ -47,7 +47,8 @@ Join us in praying for Greater Charleston. The December guide focuses on God as 
 
  <hr>    
 
- **Living Nativity**  
+ **Living Nativity**   
+Experience the wonder of the first Christmas as Folly Beach Baptist Church presents a Living Nativity this Sunday and Monday, December 20th and 21st, from 6–8 PM, featuring live animals, Mary, Joseph, and baby Jesus in a stable. Bring your family and friends as we sing beloved Christmas carols, share the greatest story ever told, and celebrate the true meaning of Christmas! 
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/76b29f94-382c-48b8-9d3e-87b03c04db99" />
 
 
