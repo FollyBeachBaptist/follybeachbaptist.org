@@ -12,6 +12,10 @@ default:
       icon: "fas fa-laptop-house fa-fw"
       url: "https://www.youtube.com/@FollyBeachBaptist/Live"  
       
+    - label: "Sign Our Guest Book"
+      icon: "fas fa-book fa-fw"
+      url: "https://docs.google.com/forms/d/e/1FAIpQLSdkO2Yy_VaO4MDe4yl2sJAPR12WcqFtSIvgOZ3hqwUtDO_c7g/viewform?usp=pp_url&entry.1637954295=Webpage+Visitor"
+      
     - label: "Instagram"
       icon: "fab fa-instagram fa-fw"
       url: "https://www.instagram.com/FollyBeachBaptist/"  
