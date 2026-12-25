@@ -6,21 +6,11 @@ header:
 
 ---  
 
-
-
-
-
-   
-
-
-
 ---
 
 
 
 **Lottie Moon Christmas Offering for International Missions**   
-
-
 
 [Learn How the Lottie Moon Christmas Offering Supports International Missions](https://www.imb.org/faq/what-is-the-lottie-moon-christmas-offering/)    
 
@@ -29,29 +19,7 @@ header:
  
 <img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/e94ef0d6-a5d0-4ead-9a7a-f042222314bb" />
 
-
- 
-
-
- 
-
-
-
  <hr>    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
  **Pray at the Pier**  
 <img width="960" height="720" alt="Pier Standard img" src="https://github.com/user-attachments/assets/cc23d3a0-b452-4a8d-8351-7b4bce6307a3" />
@@ -68,7 +36,8 @@ header:
   Mondays at 6:45pm**       
   Join a brotherhood of faith as we dive into Scripture, share life's challenges, and grow together in Christ. Whether you're new to the Bible or a seasoned believer, this group offers a welcoming space for honest conversation, spiritual encouragement, and practical application. Come as you are----Leave strengthened.
   
-<img width="960" height="720" alt="Slide17" src="https://github.com/user-attachments/assets/49101ef1-d209-4ffa-8078-d09fc26ccbab" />
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/43c3deda-afe1-4a6b-a28a-7df79982b0b5" />
+
 
 
 <hr>    
@@ -77,7 +46,8 @@ header:
 
   **Soup and Soul Ministry**  
 
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/403c6ae4-7bee-4523-aa1c-6b9f79b5f23c" />
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/7dabf164-37cb-42d4-a142-bac9b6a8229e" />
+
 
 
  <hr>   
@@ -139,7 +109,8 @@ We also have Bible studies for all ages (preschool, children, youth, and adults)
 
  **Recovery in Christ**  
 
-<img width="960" height="720" alt="RIC Standard img" src="https://github.com/user-attachments/assets/eb953ede-9c3d-45ec-9df4-0f71ef1e8b5f" />
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/2a2a9357-6295-46d5-b815-4ab7ebcdfcfc" />
+
 
 
 
