@@ -6,7 +6,7 @@ header:
 
 ---  
 
-<hr>  
+
 
 
 
@@ -16,7 +16,7 @@ header:
 
 ---
 
-<hr>  
+
 
 **Lottie Moon Christmas Offering for International Missions**   
 
@@ -32,40 +32,24 @@ header:
 
  
 
- <hr>  
+
  
 
 
 
  <hr>    
 
- **Living Nativity**   
-Experience the wonder of the first Christmas as Folly Beach Baptist Church presents a Living Nativity this Sunday and Monday, December 20th and 21st, from 6–8 PM, featuring live animals, Mary, Joseph, and baby Jesus in a stable. Bring your family and friends as we sing beloved Christmas carols, share the greatest story ever told, and celebrate the true meaning of Christmas! 
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/76b29f94-382c-48b8-9d3e-87b03c04db99" />
 
 
 
 
 
 
-<hr>  
 
 
 
-**Join us in Worship this Advent Season**  
-
-We have a limited supply of FREE Advent and Christmas Devotionals
-which accompany the Advent Sermon Series "God With Us".
-    
-<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/45359e49-8ded-4e9b-9c56-b40dc6ee1f51" />
-
-<hr>
-
-**We Will Have a Christmas Eve Service**  
-<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/293ab0ff-a20e-46ba-9da7-d953c7ea791d" />
 
 
-<hr>
 
 
 
