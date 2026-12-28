@@ -3,7 +3,7 @@ author_profile: true
 author: default
 layout: single
 header:
-  image: /assets/images/welcome-new.jpg
+  image: /assets/images/Slide15.JPG
   og_image: /assets/images/preview.jpg
 title: "Welcome"
 header_title: ""
